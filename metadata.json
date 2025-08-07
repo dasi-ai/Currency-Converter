@@ -1,0 +1,6 @@
+
+{
+  "name": "Currency Converter",
+  "description": "A real-time currency converter that allows users to convert amounts between various world currencies using up-to-date exchange rates.",
+  "requestFramePermissions": []
+}
